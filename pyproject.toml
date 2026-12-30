@@ -7,11 +7,11 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.14,<4.0"
 dependencies = [
-    "click>=8.5.0",
+    "click>=8.5.1",
     # secure-local-storage pulls in keyring so the connector can cache SSO/MFA
     # tokens — one approval per session instead of a prompt on every connect.
-    "snowflake-connector-python[secure-local-storage]>=5.1.0",
-    "python-dotenv>=1.2.4",
+    "snowflake-connector-python[secure-local-storage]>=5.4.0",
+    "python-dotenv>=1.2.5",
 ]
 
 [project.urls]
@@ -35,7 +35,7 @@ packages = [
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2"
 ruff = "^0.17"
-commitizen = "^4.19"
+commitizen = "^4.21"
 mockito = "^2.0"
 
 [tool.ruff]
