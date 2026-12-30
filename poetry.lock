@@ -234,14 +234,14 @@ files = [
 
 [[package]]
 name = "click"
-version = "8.5.0"
+version = "8.5.1"
 description = "Composable command line interface toolkit"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "click-8.5.0-py3-none-any.whl", hash = "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360"},
-    {file = "click-8.5.0.tar.gz", hash = "sha256:ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34"},
+    {file = "click-8.5.1-py3-none-any.whl", hash = "sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"},
+    {file = "click-8.5.1.tar.gz", hash = "sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4"},
 ]
 
 [[package]]
@@ -258,22 +258,22 @@ files = [
 
 [[package]]
 name = "commitizen"
-version = "4.19.3"
+version = "4.21.2"
 description = "Python commitizen client tool"
 optional = false
-python-versions = "<4.0,>=3.10"
+python-versions = "<4.0,>=3.11"
 groups = ["dev"]
 files = [
-    {file = "commitizen-4.19.3-py3-none-any.whl", hash = "sha256:d625e038cce66d92da20d24c2c366d410caca43966eba8ec036debf48fda2a68"},
-    {file = "commitizen-4.19.3.tar.gz", hash = "sha256:db77b1d521b5b9a16231a4fd5093d09ca519c5f170938806a784309b81938419"},
+    {file = "commitizen-4.21.2-py3-none-any.whl", hash = "sha256:7deeedde579ec9d8f665b906745cfd50f9818ddbbff2770445abf4cb8c03bcbe"},
+    {file = "commitizen-4.21.2.tar.gz", hash = "sha256:40b84dd62b4bce79a067060f83c91fbe6934f698bc5214774e1faddf4ae6ad0e"},
 ]
 
 [package.dependencies]
-argcomplete = ">=1.12.1,<3.8"
+argcomplete = ">=1.12.1,<3.10"
 charset-normalizer = ">=2.1.0,<4"
 colorama = ">=0.4.1,<1.0"
 decli = ">=0.6.0,<1.0"
-deprecated = ">=1.2.13,<2"
+deprecated = ">=1.2.13,<4"
 jinja2 = ">=2.10.3"
 packaging = ">=26"
 prompt-toolkit = "!=3.0.52"
@@ -630,14 +630,14 @@ dev = ["argcomplete", "asynctest ; python_version < \"3.11\"", "attrs (>=23.1)",
 
 [[package]]
 name = "python-dotenv"
-version = "1.2.4"
+version = "1.2.5"
 description = "Read key-value pairs from a .env file and set them as environment variables"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "python_dotenv-1.2.4-py3-none-any.whl", hash = "sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc"},
-    {file = "python_dotenv-1.2.4.tar.gz", hash = "sha256:f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0"},
+    {file = "python_dotenv-1.2.5-py3-none-any.whl", hash = "sha256:073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300"},
+    {file = "python_dotenv-1.2.5.tar.gz", hash = "sha256:1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245"},
 ]
 
 [package.extras]
@@ -755,68 +755,78 @@ prompt_toolkit = ">=2.0,<4.0"
 
 [[package]]
 name = "ruff"
-version = "0.17.3"
+version = "0.17.8"
 description = "An extremely fast Python linter and code formatter, written in Rust."
 optional = false
 python-versions = ">=3.7"
 groups = ["dev"]
 files = [
-    {file = "ruff-0.17.3-py3-none-linux_armv6l.whl", hash = "sha256:ab86b84cd9d05e56d329742c0cabdcbe2d1d56c98f4a04aab9b5b66196febfb4"},
-    {file = "ruff-0.17.3-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:e407b4a6852853a9a2cdce96963e94ad9775578bb44e7561a0f2829f3cc04b11"},
-    {file = "ruff-0.17.3-py3-none-macosx_11_0_arm64.whl", hash = "sha256:b75cc113b3aca388933d8296b667b1ac401a80317ea3074c9b0a66541199da29"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:ab5fa7ed5ce18554ea69d850ad162cbaa0c85fc47c08d83a569f806681c9a6ad"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:c673c170e27834d1262e3a9c1e97bdc9b9c3b180c63d89173ce69747232474c1"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:6a754c0341bc9ca151b7b335988b3263921c08859f84ca219b70cee825571b6f"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:4590b9d86c0b1543ebb09094254e191cd43fe8edaf330baa035aab03da251532"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:bbde18beccd98c29a227c63c99022e3443b99258e08326df6425dfe0443705ef"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:7fa4b0f931cdbcb8a52044f370a3eb429fb42eb88807b0e800fcaa98dd42b24e"},
-    {file = "ruff-0.17.3-py3-none-manylinux_2_31_riscv64.whl", hash = "sha256:39405f341deec934b4289634324ad695f72df2970f9121582872eaf5b722f0f5"},
-    {file = "ruff-0.17.3-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:68074094f55ca3d29ab19491f640282f7a84061c4c7977aa5094b968ca457e9a"},
-    {file = "ruff-0.17.3-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:27bb571ac78fef178fe5118d2827df95c2aae74a48fff2b15f6acd03af5ff5bb"},
-    {file = "ruff-0.17.3-py3-none-musllinux_1_2_i686.whl", hash = "sha256:029c37cbd3de48ca37aa12117bead2d065f15da17d66bf84e0d4274013705db2"},
-    {file = "ruff-0.17.3-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:692fdb46d0fd9c71e380947dc5fc72f2c3f881073bc1f739e4579376231affbe"},
-    {file = "ruff-0.17.3-py3-none-win32.whl", hash = "sha256:46539cb031b01fd29ae0a02142483c46640b233ee12bb1c1b690bffa1555d5ca"},
-    {file = "ruff-0.17.3-py3-none-win_amd64.whl", hash = "sha256:56b8ffb3f3b3cbccb8b76b71b38261b7ed982ef5d20f5b447b1b61a7f4949b24"},
-    {file = "ruff-0.17.3-py3-none-win_arm64.whl", hash = "sha256:81fce74bcd6be0e9da7c67c7553fd0f1f12964a2052cd728ef917b937a5ca1d9"},
-    {file = "ruff-0.17.3.tar.gz", hash = "sha256:a57049c8addb3662073859bb55a7ad35aa54f8a7c9ed268911d1333c5aadaaa9"},
+    {file = "ruff-0.17.8-py3-none-linux_armv6l.whl", hash = "sha256:94fd372d8e90cb23893354cc2225efcc36620659b7ecbb3c993d16c1ef1c0dae"},
+    {file = "ruff-0.17.8-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:2d0b10cb54b8b27767f1d1e4380be7073e35782706b8558b647f06d81769182b"},
+    {file = "ruff-0.17.8-py3-none-macosx_11_0_arm64.whl", hash = "sha256:c868910abb6414d441e2fd2107c26ab535f54989c9801db3779b15a4a35f92df"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:587f1062e2ad0edcee1531ec91658b4fc2380c3773c7ea94db4a4d9348002efe"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:5f911a0f292b81f9c22c5f1631e8aae7eca27a504297a49215af2eb42282bfbd"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:a075991ca59c12f20d78c89e4e461449ef91e5eb723d62aa8a471caaa753c35c"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:4df43606bfb61b83e832f78b561b77b9906e4204699ed55e56b0c5ad1fa7fb4b"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:e38042321446dd24bd5204cab6aac498f01565ee4710d84c0ffaa1bc092a8a24"},
+    {file = "ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c7bd5ecaa7d7546b337e0219be60a935b1bb9ef390fa337c7879b691bc022824"},
+    {file = "ruff-0.17.8-py3-none-manylinux_2_31_riscv64.whl", hash = "sha256:32e7799f9786c9247209890d60192fb13a79dba6fbf3563b4fa36e045e46ec4e"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:fa99ad7d33d49ef792889959f9916ca37cf4ad87f5b796a36ab0dbd3c31c1e40"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_armv7l.whl", hash = "sha256:9c84f91cdd882f8ac036c1fb18f9db3dd22f4dd7c8bb3cb293269a2c11aca71c"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_i686.whl", hash = "sha256:6dc7334818f4479f68919e4e18ecc4c17915738c738b7d3124724b64356213f0"},
+    {file = "ruff-0.17.8-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:7e7c2dfccb55165da4030be2bef959aaf5e5d80aa8b4e47c6d37089ef3fcf909"},
+    {file = "ruff-0.17.8-py3-none-win32.whl", hash = "sha256:50575bffb2dca4d030675804713f9530aa96d5051af66311d42e5d791c80fdbe"},
+    {file = "ruff-0.17.8-py3-none-win_amd64.whl", hash = "sha256:8113402adfdac5d658656755bc8c56f457d28a9396aa6668c97d14df7f6a46d2"},
+    {file = "ruff-0.17.8-py3-none-win_arm64.whl", hash = "sha256:905fbc444636ab1625d9344b7a73053224a1012d18341d589cdce69b8f924c04"},
+    {file = "ruff-0.17.8.tar.gz", hash = "sha256:8e95a0096bebf3ac5d6eb70e10ec8c72be80d33591d6edd1c5c6bc999650f248"},
 ]
 
 [[package]]
 name = "snowflake-connector-python"
-version = "5.1.0"
+version = "5.4.0"
 description = "Snowflake DB driver for Python"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "snowflake_connector_python-5.1.0-cp311-cp311-macosx_10_14_x86_64.whl", hash = "sha256:305cfe6a1a27aa8b4435fd5b2a4d5c1f62add26c30986495425f6a937abaea81"},
-    {file = "snowflake_connector_python-5.1.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:f2e409b3a404c347b717f0070536ab57c609a992cfdf6a8d0a150ba4ae7c41ba"},
-    {file = "snowflake_connector_python-5.1.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:048cd42b4579c24ad15685bc469c57aedd65cd005389c16d3badf54f370c9ee7"},
-    {file = "snowflake_connector_python-5.1.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:ed0524a25007a3850b9ec9b68adfa3866ca6d8b327331b980a765659f9053df0"},
-    {file = "snowflake_connector_python-5.1.0-cp311-cp311-win_amd64.whl", hash = "sha256:8b0ab0a2476e1bf43e9682af45fbed6cd575422641cfc4c65dd018b23ba9fae8"},
-    {file = "snowflake_connector_python-5.1.0-cp311-cp311-win_arm64.whl", hash = "sha256:57de523a22f581ecd48826dcbda61c813792daee8261ed7be751eb9cf0c1c705"},
-    {file = "snowflake_connector_python-5.1.0-cp312-cp312-macosx_10_14_x86_64.whl", hash = "sha256:86fb60cace989dd6d27769a2bfffc0b5e894095776140006e6c57fd4b5065070"},
-    {file = "snowflake_connector_python-5.1.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:525eca4af24aed27fed48c8500c2a2c6490b613b3813260a867d4430fc08dcbe"},
-    {file = "snowflake_connector_python-5.1.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:7eb533a075dae3b76b9567ecdcb6c66d57b97156cc4366f349843e49f295746a"},
-    {file = "snowflake_connector_python-5.1.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:e899d9d69bc7fb40ab531c3f34049d064dae57fcc4805d0c286aa35570e683de"},
-    {file = "snowflake_connector_python-5.1.0-cp312-cp312-win_amd64.whl", hash = "sha256:ebbdfa1a53548bb308460d75f132cc85f45dc618c16ba450b6e1486d4d08050b"},
-    {file = "snowflake_connector_python-5.1.0-cp312-cp312-win_arm64.whl", hash = "sha256:64c15ed531ff03d42c383250ffd87b7a81ff9ba78cb6b4afaaefae36e8109851"},
-    {file = "snowflake_connector_python-5.1.0-cp313-cp313-macosx_10_14_x86_64.whl", hash = "sha256:a7dc009f2c1dcbc08aee83424a13517799c5d264f57a1b5125f8ed2c92ae1602"},
-    {file = "snowflake_connector_python-5.1.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:645b75cbecdf7d25d9a28a9eb0ea259a11023a26d91ccd7dfcfd521e18493705"},
-    {file = "snowflake_connector_python-5.1.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:eceed3f35f4a6011d60da488497574f5ea587602d5e28b3c03a2784d522a4c19"},
-    {file = "snowflake_connector_python-5.1.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:8fee3c1ca1561688e5d4329845046c7ab4c7069bb003d929b39459180d00c87f"},
-    {file = "snowflake_connector_python-5.1.0-cp313-cp313-win_amd64.whl", hash = "sha256:58139ed0a04b52e0bcb9d63bdd9cc9587e3c20aa47aacd30f94ce10efd44f2c9"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:1b02df9dc7d8404f58d18152277be0a633f27ea91ecf8080d19db8a5dd6f6efc"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:e90992446e30531c4768b93461f47075ee9d7663aaf45f01a2cfac5c7529c799"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:af9246954434a7c8e3a2aa2738d6647e8aaa17449ec13592c16daf72ac0c9119"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:be60ea71271212c5169d47fb86b2e9406c6a628b6ea6acd41048f91301d1c99f"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314-win_amd64.whl", hash = "sha256:63992aebf3c0ef00aa5eca21e843a9708675a17971a97747ffd1c07e8e74f7d9"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:0c7b7f972adbf8304cb7e8e511b295cfc85bfc87eb65b6449ee4faf67822eb45"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:989102162b9508133d7ddbe195b194233aa1a7b89541f6f708ee00cb8ef96f2d"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:1ce995c75ac7c393ee1e55b25beef5c330540cb687173eb51e3989f06bc3efaf"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:f7b74b98a7dc7fe61e635e7045b5a77815ad930d6eae4535f7718b85581134bf"},
-    {file = "snowflake_connector_python-5.1.0-cp314-cp314t-win_amd64.whl", hash = "sha256:73135b51e9c58729c0f6478cb20c0847ae59ad37e787fc17c430d2c79ca90353"},
-    {file = "snowflake_connector_python-5.1.0.tar.gz", hash = "sha256:2d9eec7fbaa329b4013b9d67e01e2120fe2878854f6de421cc9d07c620fa270d"},
+    {file = "snowflake_connector_python-5.4.0-cp311-cp311-macosx_10_14_x86_64.whl", hash = "sha256:b12aa91a5dd8523dd0db1980638d044e0f080a21381139e0797d6b8f061f3379"},
+    {file = "snowflake_connector_python-5.4.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:68e31b7ccdb4220c8b4eef236f3d9a11da03f682f087c83af1f13b2ce2f8194e"},
+    {file = "snowflake_connector_python-5.4.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:94eb77fa0d912fa6d8a80c597d8480f08df8f1d681b4cf4a14dda6c927f174cf"},
+    {file = "snowflake_connector_python-5.4.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:881fe586090c4d2e1a6c091528514e83857181fc60c54b250ef6a2c94c05158b"},
+    {file = "snowflake_connector_python-5.4.0-cp311-cp311-win_amd64.whl", hash = "sha256:ed937893e6128cbf6718ebba2bb96e393647ec9e39fc3df12df9a8586d681f1b"},
+    {file = "snowflake_connector_python-5.4.0-cp311-cp311-win_arm64.whl", hash = "sha256:f4ac4b2145115545cac578c7f676f856327678ff19ebb200644e043c5a3ae840"},
+    {file = "snowflake_connector_python-5.4.0-cp312-cp312-macosx_10_14_x86_64.whl", hash = "sha256:57ae772379c71e58959ebd8a68a96fa655228fd863862a50c651acef41acf1ca"},
+    {file = "snowflake_connector_python-5.4.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:b1c760a50120f3bb60478940ab68700bb371086de99a9bc3db7ed4768b8c5a5d"},
+    {file = "snowflake_connector_python-5.4.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:f60edde905ecff86dc0521b379fce3ff1a65d0f9149a728f9d510893185b0a49"},
+    {file = "snowflake_connector_python-5.4.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:f8795d0506095b36ac4321867df0cddbb94625306df8f06200cc3f57317f6071"},
+    {file = "snowflake_connector_python-5.4.0-cp312-cp312-win_amd64.whl", hash = "sha256:2c283e3ee98a808b0591abe647d4f3a6fb2bb70fc4d3006d585d95a7ccd41d53"},
+    {file = "snowflake_connector_python-5.4.0-cp312-cp312-win_arm64.whl", hash = "sha256:efcf71ef39cb3b189ae2cd8f78cda29ee594cf61b69717284fd870cedbac4356"},
+    {file = "snowflake_connector_python-5.4.0-cp313-cp313-macosx_10_14_x86_64.whl", hash = "sha256:68c8000d15f4f9c53d2fd132ed466727ddbc6f04e5842c940aa9924a8ebbf580"},
+    {file = "snowflake_connector_python-5.4.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:dce96b768b96764ece1d4fb6bc19470e920bc0e01d0c1f3b101acca1f50ebec2"},
+    {file = "snowflake_connector_python-5.4.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:e8931bdcbce367e5c96faa1620cd77945cbf3806381815fb7141b83386d257a4"},
+    {file = "snowflake_connector_python-5.4.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:ab587dab6e0afdcedc423f3c620be1dc619e0ed65076e1554edfdee2ad01db50"},
+    {file = "snowflake_connector_python-5.4.0-cp313-cp313-win_amd64.whl", hash = "sha256:fed823c69f50086f08b1ad09a98acf0f09bf377d82f8af2e0c0530fedb764c1e"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:ed144248118e5623c293d2b1357501b13540a7b67813fb1fa3e211dec1c919c3"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:e9d130e7e6d1fa1e8a502253ff1309afbf9d0559425720130e9bbed4ecda46b9"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:3c717a6ff7c3328c8ecdb5f5c2b214d7c9707c5c41870bb734603840203c6716"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:2ea1b41f8e59ea023008c168b34f07bd6573a1d06d30181f6e748582cabbf7da"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314-win_amd64.whl", hash = "sha256:a20552441056caa750e66cf12291d8916fee9b5d61064581290b0d5f1c4d00a0"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:dff688246248165bf1bd881308fdcf453c98e3335cfe3a49103efe31abf9217a"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:4fa48fac78d3b491c553d85ec382acfdd4483dfca99be0211b632215cd148e5c"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:003f1c235067edf2eccd6b8b1064f52068890c54888b7bfa6650d178df456f72"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:399747f155175a4463fe5f179b9a93251805bc35f6f90d8c458c83f41e950729"},
+    {file = "snowflake_connector_python-5.4.0-cp314-cp314t-win_amd64.whl", hash = "sha256:a7c815a324088d11104c70967935dff2519aafe925400aee2ba74af527f9625b"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:647d5eca22137a798e85b1fea4f3c075c8495ad82061efda65c84ff836020bb8"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:9396083e6dbab8584885f61d9d21fb928f43294188c353a779f50c38a1031fb4"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:42d609ffd10eeb5c0a790e0491f2815e4aa7c7d01ec6fdbcf7a806170856f112"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:bd41840e5ad3ec9f3984b4e7e83fc2b0e0cb58e53d1662a1091392ef90b790f3"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315-win_amd64.whl", hash = "sha256:8ab1fad8ea301a351d0b20d0777b3b0f1eb8dcb2862862b04600d1e3a9120730"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:d5b15179b3794e1bbd617420a73f2d886512e2daeb982d016fdf652dda8a80dd"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:2f6f0bfb9aa4b522fc726f9cfbcd5cecbcce101ca77e24f9925be00044db23f0"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:861f6bbff515d9d5c6b64875e8b7dd75d4fccc3f0ad3a70e2cd0ea8e3633e1c3"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:23fefb77fc4e9311c96bcece4fb7a6c774ac1343231fe90f5192a16455b12f16"},
+    {file = "snowflake_connector_python-5.4.0-cp315-cp315t-win_amd64.whl", hash = "sha256:9bfa464986d8bef3eb0c667c3ab2ef7facbddcdeeaf34be957f7f6caee622fdb"},
+    {file = "snowflake_connector_python-5.4.0.tar.gz", hash = "sha256:66358cb2daf4e0c57ebdf8817796c69ce80df432a30a5506889e4e5cbcd01e8f"},
 ]
 
 [package.dependencies]
@@ -827,9 +837,9 @@ tomlkit = ">=0.13"
 
 [package.extras]
 dev = ["hatchling", "mypy", "mypy-protobuf", "ruff", "types-protobuf", "types-pytz"]
-pandas = ["pandas (>=1.0.0,<3.0.0) ; python_version < \"3.13\"", "pandas (>=2.1.2,<3.0.0) ; python_version >= \"3.13\"", "pyarrow (>=14.0.1)"]
+pandas = ["pandas (>=1.0.0) ; python_version < \"3.13\"", "pandas (>=2.1.2) ; python_version >= \"3.13\" and python_version < \"3.15\"", "pandas (>=3.0.0) ; python_version >= \"3.15\"", "pyarrow (>=14.0.1)"]
 pyarrow = ["pyarrow (>=14.0.1)"]
-test = ["brotli", "hypothesis", "numpy (>=1.23.0) ; python_version < \"3.12\"", "numpy (>=1.26.0) ; python_version == \"3.12\"", "numpy (>=2.1.0) ; python_version >= \"3.13\"", "pytest (>=8)", "pytest-cov", "pytest-json-report", "pytest-randomly", "pytest-rerunfailures", "pytest-split", "pytest-timeout", "pytest-xdist", "requests", "tomlkit", "tzdata", "zstandard"]
+test = ["brotli", "gevent (>=25.9.1) ; python_version < \"3.14\"", "hypothesis", "numpy (>=1.23.0) ; python_version < \"3.12\"", "numpy (>=1.26.0) ; python_version == \"3.12\"", "numpy (>=2.1.0) ; python_version >= \"3.13\"", "pytest (>=8)", "pytest-cov", "pytest-json-report", "pytest-randomly", "pytest-rerunfailures", "pytest-split", "pytest-timeout", "pytest-xdist", "requests", "tomlkit", "tzdata", "zstandard"]
 
 [[package]]
 name = "termcolor"
@@ -976,4 +986,4 @@ dev = ["pytest", "setuptools"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14,<4.0"
-content-hash = "adf3ca4fce0df364f6ff0f3f381ea4c39cf173cbd4a44467d7650ef5b48979bd"
+content-hash = "b630654e013581dbb99e2d2fb68f9deda66fcd7a4ed196908ad4f96750e9def2"
